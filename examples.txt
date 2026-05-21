@@ -1,0 +1,66 @@
+java
+    Summary
+
+    Junior Java Developer with knowledge of Java programming, object-oriented design, and backend development. Experienced in building applications, working with databases, and solving programming problems. Passionate about software development and continuously improving technical skills.
+
+    Skills
+    Java, C++, Python, JavaScript
+    Object-Oriented Programming (OOP)
+    SQL, MySQL, SQL Server
+    HTML, CSS
+    Data Structures & Algorithms
+    Git & GitHub
+    Experience
+
+    Software Development Intern – Digital Egypt Pioneers Initiative (2024)
+
+    Assisted in developing backend systems and applications.
+    Worked with databases and software debugging.
+    Education
+
+    Faculty of Artificial Intelligence – Menoufia University
+    2023 – 2027
+
+    Projects
+    Student management system using databases and forms.
+    Java console applications and problem-solving projects.
+    Telegram bot for educational resources and automation.
+
+
+
+
+
+
+
+
+
+
+
+data science
+Junior Data Scientist with strong foundations in Python, machine learning, and data analysis. Experienced in building predictive models, cleaning datasets, and visualizing insights. Passionate about turning raw data into actionable intelligence and building AI-driven solutions.
+
+Skills
+
+Programming & Tools
+
+Python (Advanced)
+SQL, MySQL, SQL Server
+Git & GitHub
+
+Data Science & Machine Learning
+
+Pandas, NumPy, Matplotlib, Seaborn
+Scikit-learn (Regression, Classification, Clustering)
+Basic Deep Learning (PyTorch)
+Data Cleaning, Feature Engineering
+
+Mathematics & Concepts
+
+Probability & Statistics
+Linear Algebra basics
+Data Structures & Algorithms
+
+Visualization
+
+Matplotlib
+Seaborn
